@@ -265,6 +265,12 @@ def build_manifest(
         if not bin_path.is_file():
             missing_pairs.append(param_path.relative_to(repo_root).as_posix())
             continue
+        if b"\r" in param_path.read_bytes():
+            raise ValueError(
+                f"CR/CRLF line endings detected in {param_path.relative_to(repo_root).as_posix()}; "
+                "normalize to LF (e.g. `git add --renormalize . && git checkout -- models`) "
+                "so manifest checksums match raw LF blobs in Git."
+            )
         seen_bins.add(bin_path.resolve())
 
         rel_stem = param_path.relative_to(models_root).with_suffix("").as_posix()
@@ -387,7 +393,8 @@ def main(argv: list[str] | None = None) -> int:
         if not output_path.is_file():
             print(f"Manifest missing: {output_path}", file=sys.stderr)
             return 1
-        current_text = output_path.read_text(encoding="utf-8")
+        with output_path.open("r", encoding="utf-8", newline="") as fh:
+            current_text = fh.read()
         if current_text != rendered:
             print(f"Manifest out of date: {output_path}", file=sys.stderr)
             return 1
@@ -397,7 +404,8 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 0
 
-    output_path.write_text(rendered, encoding="utf-8")
+    with output_path.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(rendered)
     print(
         f"Wrote {output_path}: {len(manifest['models'])} models "
         f"(catalog_version={manifest['catalog_version']})"
