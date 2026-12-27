@@ -1,0 +1,1997 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026.12.24.2",
+  "generated_at": "2026-12-24T09:43:40Z",
+  "models_root": "models",
+  "models": {
+    "ClearReality/4x-ClearRealityV1-fp16": {
+      "version": 1,
+      "total_size": 864986,
+      "tags": [
+        "photo",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/ClearReality/4x-ClearRealityV1-fp16.param",
+          "local_path": "ClearReality/4x-ClearRealityV1-fp16.param",
+          "size": 10186,
+          "sha256": "1d7f6993b2e5e5ee273ee58967ea3f951955d1d666c29c37a6719bf45d3d7276"
+        },
+        {
+          "repo_path": "models/ClearReality/4x-ClearRealityV1-fp16.bin",
+          "local_path": "ClearReality/4x-ClearRealityV1-fp16.bin",
+          "size": 854800,
+          "sha256": "16711017a768397dd9ce0c3ab58900a67b433d7025248d58afa58764ab17e78b"
+        }
+      ]
+    },
+    "ClearReality/4x-ClearRealityV1_Soft-fp16": {
+      "version": 1,
+      "total_size": 864986,
+      "tags": [
+        "photo",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/ClearReality/4x-ClearRealityV1_Soft-fp16.param",
+          "local_path": "ClearReality/4x-ClearRealityV1_Soft-fp16.param",
+          "size": 10186,
+          "sha256": "1d7f6993b2e5e5ee273ee58967ea3f951955d1d666c29c37a6719bf45d3d7276"
+        },
+        {
+          "repo_path": "models/ClearReality/4x-ClearRealityV1_Soft-fp16.bin",
+          "local_path": "ClearReality/4x-ClearRealityV1_Soft-fp16.bin",
+          "size": 854800,
+          "sha256": "4e4591b96fa6ec9322e77f978d128eaed040f3961c4005db91f819cfd27e3799"
+        }
+      ]
+    },
+    "NMKD/4x_NMKD-Siax_200k-fp16": {
+      "version": 1,
+      "total_size": 33591100,
+      "tags": [
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/NMKD/4x_NMKD-Siax_200k-fp16.param",
+          "local_path": "NMKD/4x_NMKD-Siax_200k-fp16.param",
+          "size": 166580,
+          "sha256": "6b34402c8c156b5b9f2b14347d65ee03391492b07f5237bf3173596b56be4e46"
+        },
+        {
+          "repo_path": "models/NMKD/4x_NMKD-Siax_200k-fp16.bin",
+          "local_path": "NMKD/4x_NMKD-Siax_200k-fp16.bin",
+          "size": 33424520,
+          "sha256": "fcf1abdf451e743075fba62689c68d116d993b7fe633d5645c1e109b197f8835"
+        }
+      ]
+    },
+    "NMKD/4x_NMKD-Superscale-SP_178000_G-fp16": {
+      "version": 1,
+      "total_size": 33591100,
+      "tags": [
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/NMKD/4x_NMKD-Superscale-SP_178000_G-fp16.param",
+          "local_path": "NMKD/4x_NMKD-Superscale-SP_178000_G-fp16.param",
+          "size": 166580,
+          "sha256": "6b34402c8c156b5b9f2b14347d65ee03391492b07f5237bf3173596b56be4e46"
+        },
+        {
+          "repo_path": "models/NMKD/4x_NMKD-Superscale-SP_178000_G-fp16.bin",
+          "local_path": "NMKD/4x_NMKD-Superscale-SP_178000_G-fp16.bin",
+          "size": 33424520,
+          "sha256": "4ab62811619df97815e89ea2dc097f42bac3700bf045f5b43b1c78e0b5392f00"
+        }
+      ]
+    },
+    "ani4k/2x_Ani4Kv2_G6i2_Compact_107500": {
+      "version": 1,
+      "total_size": 1209266,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/ani4k/2x_Ani4Kv2_G6i2_Compact_107500.param",
+          "local_path": "ani4k/2x_Ani4Kv2_G6i2_Compact_107500.param",
+          "size": 3514,
+          "sha256": "61133d9ebb6677ba67dee9e7a005baee52ef9a9495cfceaea980a1205d81a4d9"
+        },
+        {
+          "repo_path": "models/ani4k/2x_Ani4Kv2_G6i2_Compact_107500.bin",
+          "local_path": "ani4k/2x_Ani4Kv2_G6i2_Compact_107500.bin",
+          "size": 1205752,
+          "sha256": "ba16c5aa635a8164fc5a8b1320b09a50e846e6c331b5549156835eb0eaa827f0"
+        }
+      ]
+    },
+    "ani4k/2x_Ani4Kv2_G6i2_UltraCompact_105K": {
+      "version": 1,
+      "total_size": 613874,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/ani4k/2x_Ani4Kv2_G6i2_UltraCompact_105K.param",
+          "local_path": "ani4k/2x_Ani4Kv2_G6i2_UltraCompact_105K.param",
+          "size": 2074,
+          "sha256": "2227c3405c3dfd51e638e28cb787b2f0ff2b4e9d4561a2c05fcf006487c6e44b"
+        },
+        {
+          "repo_path": "models/ani4k/2x_Ani4Kv2_G6i2_UltraCompact_105K.bin",
+          "local_path": "ani4k/2x_Ani4Kv2_G6i2_UltraCompact_105K.bin",
+          "size": 611800,
+          "sha256": "1f62dff3d5224ced8745ea9bb5bd513aa32894f55fadbe9b6203a03794d4b21a"
+        }
+      ]
+    },
+    "apisr/2x_APISR_RRDB_GAN_generator": {
+      "version": 1,
+      "total_size": 8980916,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/apisr/2x_APISR_RRDB_GAN_generator.param",
+          "local_path": "apisr/2x_APISR_RRDB_GAN_generator.param",
+          "size": 27048,
+          "sha256": "c9b63bcb189a2b1266f984a7bba4967259ff52cc92937e7960b50e8d1f20cb55"
+        },
+        {
+          "repo_path": "models/apisr/2x_APISR_RRDB_GAN_generator.bin",
+          "local_path": "apisr/2x_APISR_RRDB_GAN_generator.bin",
+          "size": 8953868,
+          "sha256": "6a9e20d9c6bf7e60fdbd06be7721fd03d0401485abb268a1c26f7b2a75edd025"
+        }
+      ]
+    },
+    "apisr/4x_APISR_RRDB_GAN_generator": {
+      "version": 1,
+      "total_size": 8970477,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/apisr/4x_APISR_RRDB_GAN_generator.param",
+          "local_path": "apisr/4x_APISR_RRDB_GAN_generator.param",
+          "size": 26977,
+          "sha256": "b1db0322163190fd7c5bcc629e855e51a20531f0009316ad440cac6e2162f12f"
+        },
+        {
+          "repo_path": "models/apisr/4x_APISR_RRDB_GAN_generator.bin",
+          "local_path": "apisr/4x_APISR_RRDB_GAN_generator.bin",
+          "size": 8943500,
+          "sha256": "1264cfd2c80897d6b6bc2baa515d01a33161c17b8a4598578814a77723341b25"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_Compact": {
+      "version": 1,
+      "total_size": 1209339,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_Compact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_Compact.param",
+          "size": 3587,
+          "sha256": "f06ae006ea507ba720f2a058a035ca1c78647dd24b5a0d2944dbc1fd6d5f8be8"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_Compact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_Compact.bin",
+          "size": 1205752,
+          "sha256": "125a0058e209f499acbb3bd5a332be0e5d30294a5f2e78a77b554382c0f14214"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact": {
+      "version": 1,
+      "total_size": 93378,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact.param",
+          "size": 2138,
+          "sha256": "24262f73a5f3ee5ed267219953a8959e9b97aa869854448dd8c1312310d11aaf"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact.bin",
+          "size": 91240,
+          "sha256": "fbdc8b76b18646861069fc06c60ab729773a77feee5e656c9584d186380fd33c"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_UltraCompact": {
+      "version": 1,
+      "total_size": 613947,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_UltraCompact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_UltraCompact.param",
+          "size": 2147,
+          "sha256": "29a85c2655d6eb4e6298e6b60ffb34d569f7c3698a5eb4f1e829fd23d83f97f9"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_UltraCompact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_UltraCompact.bin",
+          "size": 611800,
+          "sha256": "1082beffdcc5711a5ce75aa6d15731dc96eb9a4633761e7ebb26cd4c76b6f3fb"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_HD_V3_Compact": {
+      "version": 1,
+      "total_size": 1209339,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3_Compact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3_Compact.param",
+          "size": 3587,
+          "sha256": "f06ae006ea507ba720f2a058a035ca1c78647dd24b5a0d2944dbc1fd6d5f8be8"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3_Compact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3_Compact.bin",
+          "size": 1205752,
+          "sha256": "1ed7becb7e2c2369d110692645ee7db355e0e4bf1a51dc6ef4170b41853371b7"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_HD_V3_SuperUltraCompact": {
+      "version": 1,
+      "total_size": 93378,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3_SuperUltraCompact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3_SuperUltraCompact.param",
+          "size": 2138,
+          "sha256": "24262f73a5f3ee5ed267219953a8959e9b97aa869854448dd8c1312310d11aaf"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3_SuperUltraCompact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3_SuperUltraCompact.bin",
+          "size": 91240,
+          "sha256": "af47c83b83b6b143f4823d8514034f7ef52cd19c7caa0605fb6a7bef5c664a82"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_HD_V3_UltraCompact": {
+      "version": 1,
+      "total_size": 613947,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3_UltraCompact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3_UltraCompact.param",
+          "size": 2147,
+          "sha256": "29a85c2655d6eb4e6298e6b60ffb34d569f7c3698a5eb4f1e829fd23d83f97f9"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_HD_V3_UltraCompact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_HD_V3_UltraCompact.bin",
+          "size": 611800,
+          "sha256": "949ca58f9c82bd9694db8d59a69705c740e76f17019bde6bc35bbe84735e9147"
+        }
+      ]
+    },
+    "janai/Anime/2x_AnimeJaNai_SD_V1beta34_Compact": {
+      "version": 1,
+      "total_size": 1209339,
+      "tags": [
+        "anime",
+        "video",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_SD_V1beta34_Compact.param",
+          "local_path": "janai/Anime/2x_AnimeJaNai_SD_V1beta34_Compact.param",
+          "size": 3587,
+          "sha256": "f06ae006ea507ba720f2a058a035ca1c78647dd24b5a0d2944dbc1fd6d5f8be8"
+        },
+        {
+          "repo_path": "models/janai/Anime/2x_AnimeJaNai_SD_V1beta34_Compact.bin",
+          "local_path": "janai/Anime/2x_AnimeJaNai_SD_V1beta34_Compact.bin",
+          "size": 1205752,
+          "sha256": "dd3ea18d8e63b9c55ae66fbb441ce2375be867e1dae7a904bc9a2441c443b3c4"
+        }
+      ]
+    },
+    "janai/Illustration/2x_IllustrationJaNai_V1_ESRGAN_120k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Illustration/2x_IllustrationJaNai_V1_ESRGAN_120k.param",
+          "local_path": "janai/Illustration/2x_IllustrationJaNai_V1_ESRGAN_120k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Illustration/2x_IllustrationJaNai_V1_ESRGAN_120k.bin",
+          "local_path": "janai/Illustration/2x_IllustrationJaNai_V1_ESRGAN_120k.bin",
+          "size": 33434888,
+          "sha256": "502d8346612101a98c0c99fec778fea766bc8965703086e2ef1084111f8e2012"
+        }
+      ]
+    },
+    "janai/Illustration/2x_IllustrationJaNai_V3denoise_SPAN_S_30k_fp16": {
+      "version": 1,
+      "total_size": 829438,
+      "tags": [
+        "illustration",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Illustration/2x_IllustrationJaNai_V3denoise_SPAN_S_30k_fp16.param",
+          "local_path": "janai/Illustration/2x_IllustrationJaNai_V3denoise_SPAN_S_30k_fp16.param",
+          "size": 5910,
+          "sha256": "fdf37dcd1248cf2691db2f554985dfafd9b8e1fc445bf002d2bc5cc6168e7207"
+        },
+        {
+          "repo_path": "models/janai/Illustration/2x_IllustrationJaNai_V3denoise_SPAN_S_30k_fp16.bin",
+          "local_path": "janai/Illustration/2x_IllustrationJaNai_V3denoise_SPAN_S_30k_fp16.bin",
+          "size": 823528,
+          "sha256": "9543391d814cacc334c68afab026926c06b898cfa0122eaf1fe265e7dcdc5811"
+        }
+      ]
+    },
+    "janai/Illustration/2x_IllustrationJaNai_V3detail_SPAN_S_40k_fp16": {
+      "version": 1,
+      "total_size": 829438,
+      "tags": [
+        "illustration",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Illustration/2x_IllustrationJaNai_V3detail_SPAN_S_40k_fp16.param",
+          "local_path": "janai/Illustration/2x_IllustrationJaNai_V3detail_SPAN_S_40k_fp16.param",
+          "size": 5910,
+          "sha256": "fdf37dcd1248cf2691db2f554985dfafd9b8e1fc445bf002d2bc5cc6168e7207"
+        },
+        {
+          "repo_path": "models/janai/Illustration/2x_IllustrationJaNai_V3detail_SPAN_S_40k_fp16.bin",
+          "local_path": "janai/Illustration/2x_IllustrationJaNai_V3detail_SPAN_S_40k_fp16.bin",
+          "size": 823528,
+          "sha256": "5938edb388358ce621296174defe6c1e961843dbea9427c1d4b0909591d02c74"
+        }
+      ]
+    },
+    "janai/Illustration/4x_IllustrationJaNai_V1_ESRGAN_135k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Illustration/4x_IllustrationJaNai_V1_ESRGAN_135k.param",
+          "local_path": "janai/Illustration/4x_IllustrationJaNai_V1_ESRGAN_135k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Illustration/4x_IllustrationJaNai_V1_ESRGAN_135k.bin",
+          "local_path": "janai/Illustration/4x_IllustrationJaNai_V1_ESRGAN_135k.bin",
+          "size": 33424520,
+          "sha256": "1d5f792cd58cf31213193467b0ab5f2ff9a2e3de63d3bf8caa8abe8eebe95df5"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_1200p_V1_ESRGAN_70k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1200p_V1_ESRGAN_70k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_1200p_V1_ESRGAN_70k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1200p_V1_ESRGAN_70k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_1200p_V1_ESRGAN_70k.bin",
+          "size": 33434888,
+          "sha256": "a43863c544be988b13f5e01932904b40b649abb01f5bf4c561dcaf669a369127"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_1300p_V1_ESRGAN_75k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1300p_V1_ESRGAN_75k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_1300p_V1_ESRGAN_75k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1300p_V1_ESRGAN_75k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_1300p_V1_ESRGAN_75k.bin",
+          "size": 33434888,
+          "sha256": "330544ccd2fdaf14611d49f351a8efc27a98994d1be0715f224809a64809f68c"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_1400p_V1_ESRGAN_70k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1400p_V1_ESRGAN_70k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_1400p_V1_ESRGAN_70k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1400p_V1_ESRGAN_70k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_1400p_V1_ESRGAN_70k.bin",
+          "size": 33434888,
+          "sha256": "308c68ddf03f5b6e718c92433f90b180c1e630d29bf5519e64da59e0cf4dce8b"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_1500p_V1_ESRGAN_90k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1500p_V1_ESRGAN_90k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_1500p_V1_ESRGAN_90k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1500p_V1_ESRGAN_90k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_1500p_V1_ESRGAN_90k.bin",
+          "size": 33434888,
+          "sha256": "0776836e9e48bb34624451a1f0dc862bb34251c95bd66e77ee72002711a097bf"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_1600p_V1_ESRGAN_90k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1600p_V1_ESRGAN_90k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_1600p_V1_ESRGAN_90k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1600p_V1_ESRGAN_90k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_1600p_V1_ESRGAN_90k.bin",
+          "size": 33434888,
+          "sha256": "055ef29e4093e3d2babcd97f8aaf457aa53864873dfc0ffeb270d12251621ef9"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_1920p_V1_ESRGAN_70k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1920p_V1_ESRGAN_70k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_1920p_V1_ESRGAN_70k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_1920p_V1_ESRGAN_70k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_1920p_V1_ESRGAN_70k.bin",
+          "size": 33434888,
+          "sha256": "82f49e129946aa2bb90d979d6c0f053641ae201d2471912afe166f657db30aad"
+        }
+      ]
+    },
+    "janai/Manga/2x_MangaJaNai_2048p_V1_ESRGAN_95k": {
+      "version": 1,
+      "total_size": 33498455,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_2048p_V1_ESRGAN_95k.param",
+          "local_path": "janai/Manga/2x_MangaJaNai_2048p_V1_ESRGAN_95k.param",
+          "size": 63567,
+          "sha256": "8954bc10aa6348c3a19766e9c939cc9187ba7075d6cf6f7afb83b125afa424c6"
+        },
+        {
+          "repo_path": "models/janai/Manga/2x_MangaJaNai_2048p_V1_ESRGAN_95k.bin",
+          "local_path": "janai/Manga/2x_MangaJaNai_2048p_V1_ESRGAN_95k.bin",
+          "size": 33434888,
+          "sha256": "ed5f0086c80df29be36f22390e44704897e96317b999cc84fc15ebbbf334434b"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_1200p_V1_ESRGAN_70k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1200p_V1_ESRGAN_70k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_1200p_V1_ESRGAN_70k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1200p_V1_ESRGAN_70k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_1200p_V1_ESRGAN_70k.bin",
+          "size": 33424520,
+          "sha256": "47d2ab8dec0bb4e430aa62b104647c324e96d70beedefe5cb22e78ca0be41ecc"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_1300p_V1_ESRGAN_75k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1300p_V1_ESRGAN_75k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_1300p_V1_ESRGAN_75k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1300p_V1_ESRGAN_75k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_1300p_V1_ESRGAN_75k.bin",
+          "size": 33424520,
+          "sha256": "56cfd60e5d74b5ad83615442bf3ad92f9754b7afb0187c6670c155f39c7735e7"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_1400p_V1_ESRGAN_105k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1400p_V1_ESRGAN_105k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_1400p_V1_ESRGAN_105k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1400p_V1_ESRGAN_105k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_1400p_V1_ESRGAN_105k.bin",
+          "size": 33424520,
+          "sha256": "57e47b7f4c0f17335d58e546d6dc9305ac33eef116ea66ca10ceae94c1266c42"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_1500p_V1_ESRGAN_105k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1500p_V1_ESRGAN_105k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_1500p_V1_ESRGAN_105k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1500p_V1_ESRGAN_105k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_1500p_V1_ESRGAN_105k.bin",
+          "size": 33424520,
+          "sha256": "45070939a3609bdfa1a2c18d5d488b51c406f8b84c328c22c1c57e9721a8e200"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_1600p_V1_ESRGAN_70k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1600p_V1_ESRGAN_70k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_1600p_V1_ESRGAN_70k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1600p_V1_ESRGAN_70k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_1600p_V1_ESRGAN_70k.bin",
+          "size": 33424520,
+          "sha256": "9262157a138f6db16bdd101af963e1c720dd64f48285d1aef6ad0741d6693e52"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_1920p_V1_ESRGAN_105k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1920p_V1_ESRGAN_105k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_1920p_V1_ESRGAN_105k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_1920p_V1_ESRGAN_105k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_1920p_V1_ESRGAN_105k.bin",
+          "size": 33424520,
+          "sha256": "cec72d39ce4fd74faaa2182561ce09e7e8002940d112708b78f00eb8b605117a"
+        }
+      ]
+    },
+    "janai/Manga/4x_MangaJaNai_2048p_V1_ESRGAN_70k": {
+      "version": 1,
+      "total_size": 33488045,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_2048p_V1_ESRGAN_70k.param",
+          "local_path": "janai/Manga/4x_MangaJaNai_2048p_V1_ESRGAN_70k.param",
+          "size": 63525,
+          "sha256": "a64d701ebf6507dedf71fca423894eeb19896afbb890c9693065c5e3245c28cf"
+        },
+        {
+          "repo_path": "models/janai/Manga/4x_MangaJaNai_2048p_V1_ESRGAN_70k.bin",
+          "local_path": "janai/Manga/4x_MangaJaNai_2048p_V1_ESRGAN_70k.bin",
+          "size": 33424520,
+          "sha256": "51f90f33fb4265f04305d900d9c6d1e8168f27d131d0f0c31dcfa19cc4c6c4fb"
+        }
+      ]
+    },
+    "nomos/4xNomos2_realplksr_dysample_fp16": {
+      "version": 1,
+      "total_size": 14868703,
+      "tags": [
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/nomos/4xNomos2_realplksr_dysample_fp16.param",
+          "local_path": "nomos/4xNomos2_realplksr_dysample_fp16.param",
+          "size": 36331,
+          "sha256": "554d6df77ec4fddb3015b2676c1a2e6c1777318bb1fecc1ed2c12000a40c91b0"
+        },
+        {
+          "repo_path": "models/nomos/4xNomos2_realplksr_dysample_fp16.bin",
+          "local_path": "nomos/4xNomos2_realplksr_dysample_fp16.bin",
+          "size": 14832372,
+          "sha256": "fcd3b5fa9aed66fe3b8abc2017f8389cf7002aa528a373378babcf5b45151eb4"
+        }
+      ]
+    },
+    "nomos/4xNomos8kSC_fp16": {
+      "version": 1,
+      "total_size": 33591139,
+      "tags": [
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/nomos/4xNomos8kSC_fp16.param",
+          "local_path": "nomos/4xNomos8kSC_fp16.param",
+          "size": 166619,
+          "sha256": "88351ac76c5c108909e520644d0d398d870b5f0b3500d2a3284b4937edd03abe"
+        },
+        {
+          "repo_path": "models/nomos/4xNomos8kSC_fp16.bin",
+          "local_path": "nomos/4xNomos8kSC_fp16.bin",
+          "size": 33424520,
+          "sha256": "109d4765bc8ac733e424010f869cabdf7060f2b4855be2829342802984da451a"
+        }
+      ]
+    },
+    "nomos/4xNomos8k_span_otf_medium_fp16": {
+      "version": 1,
+      "total_size": 864986,
+      "tags": [
+        "photo",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/nomos/4xNomos8k_span_otf_medium_fp16.param",
+          "local_path": "nomos/4xNomos8k_span_otf_medium_fp16.param",
+          "size": 10186,
+          "sha256": "1d7f6993b2e5e5ee273ee58967ea3f951955d1d666c29c37a6719bf45d3d7276"
+        },
+        {
+          "repo_path": "models/nomos/4xNomos8k_span_otf_medium_fp16.bin",
+          "local_path": "nomos/4xNomos8k_span_otf_medium_fp16.bin",
+          "size": 854800,
+          "sha256": "2ad6ebde47df97f8ee22aae497f0127d53ed0153437af9c6bc5301a1d2907c6c"
+        }
+      ]
+    },
+    "nomos/4xNomos8k_span_otf_strong_fp16": {
+      "version": 1,
+      "total_size": 864986,
+      "tags": [
+        "photo",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/nomos/4xNomos8k_span_otf_strong_fp16.param",
+          "local_path": "nomos/4xNomos8k_span_otf_strong_fp16.param",
+          "size": 10186,
+          "sha256": "1d7f6993b2e5e5ee273ee58967ea3f951955d1d666c29c37a6719bf45d3d7276"
+        },
+        {
+          "repo_path": "models/nomos/4xNomos8k_span_otf_strong_fp16.bin",
+          "local_path": "nomos/4xNomos8k_span_otf_strong_fp16.bin",
+          "size": 854800,
+          "sha256": "dad121abd5fb895b8b200441181329b5b57b6b2ab480a943eda7ec3c69af4a15"
+        }
+      ]
+    },
+    "nomos/4xNomos8k_span_otf_weak_fp16": {
+      "version": 1,
+      "total_size": 864986,
+      "tags": [
+        "photo",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/nomos/4xNomos8k_span_otf_weak_fp16.param",
+          "local_path": "nomos/4xNomos8k_span_otf_weak_fp16.param",
+          "size": 10186,
+          "sha256": "1d7f6993b2e5e5ee273ee58967ea3f951955d1d666c29c37a6719bf45d3d7276"
+        },
+        {
+          "repo_path": "models/nomos/4xNomos8k_span_otf_weak_fp16.bin",
+          "local_path": "nomos/4xNomos8k_span_otf_weak_fp16.bin",
+          "size": 854800,
+          "sha256": "9b63d86f83d733a07c2dbb6b1e6892eaa42ca143180479c2407d6922f838c4de"
+        }
+      ]
+    },
+    "nomos/4xNomosWebPhoto_esrgan_fp16": {
+      "version": 1,
+      "total_size": 33591139,
+      "tags": [
+        "photo",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/nomos/4xNomosWebPhoto_esrgan_fp16.param",
+          "local_path": "nomos/4xNomosWebPhoto_esrgan_fp16.param",
+          "size": 166619,
+          "sha256": "88351ac76c5c108909e520644d0d398d870b5f0b3500d2a3284b4937edd03abe"
+        },
+        {
+          "repo_path": "models/nomos/4xNomosWebPhoto_esrgan_fp16.bin",
+          "local_path": "nomos/4xNomosWebPhoto_esrgan_fp16.bin",
+          "size": 33424520,
+          "sha256": "99df8408f2a6efd21e008c23256f29ddc93311a9a01dab57c4fa66f1a821f267"
+        }
+      ]
+    },
+    "other/Anime/2x-AnimeSharpV4_RCAN-fp16": {
+      "version": 1,
+      "total_size": 31127053,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Anime/2x-AnimeSharpV4_RCAN-fp16.param",
+          "local_path": "other/Anime/2x-AnimeSharpV4_RCAN-fp16.param",
+          "size": 154057,
+          "sha256": "ef32a872663b6fd61c102614b271f5684e2c94b4279a35cb46af08969a7c2de1"
+        },
+        {
+          "repo_path": "models/other/Anime/2x-AnimeSharpV4_RCAN-fp16.bin",
+          "local_path": "other/Anime/2x-AnimeSharpV4_RCAN-fp16.bin",
+          "size": 30972996,
+          "sha256": "ee61e7fcce8d4fa9875939a3fe4a7541b88f23bb4c371617569a6f981bda8070"
+        }
+      ]
+    },
+    "other/Anime/2x_ModernSpanimationV2-fp16": {
+      "version": 1,
+      "total_size": 829438,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Anime/2x_ModernSpanimationV2-fp16.param",
+          "local_path": "other/Anime/2x_ModernSpanimationV2-fp16.param",
+          "size": 5910,
+          "sha256": "fdf37dcd1248cf2691db2f554985dfafd9b8e1fc445bf002d2bc5cc6168e7207"
+        },
+        {
+          "repo_path": "models/other/Anime/2x_ModernSpanimationV2-fp16.bin",
+          "local_path": "other/Anime/2x_ModernSpanimationV2-fp16.bin",
+          "size": 823528,
+          "sha256": "6e3656e9379e805e8e7e78ca0789bf5a162a14d2acb5e1a1035874229d2857b0"
+        }
+      ]
+    },
+    "other/Anime/4x-AnimeSharp-fp16": {
+      "version": 1,
+      "total_size": 33591100,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Anime/4x-AnimeSharp-fp16.param",
+          "local_path": "other/Anime/4x-AnimeSharp-fp16.param",
+          "size": 166580,
+          "sha256": "6b34402c8c156b5b9f2b14347d65ee03391492b07f5237bf3173596b56be4e46"
+        },
+        {
+          "repo_path": "models/other/Anime/4x-AnimeSharp-fp16.bin",
+          "local_path": "other/Anime/4x-AnimeSharp-fp16.bin",
+          "size": 33424520,
+          "sha256": "e01e08a518c815f38a99b265d7221e2801c8429ff35e3f14403693a81cd78252"
+        }
+      ]
+    },
+    "other/Manga/4x-Manga109Attempt-fp16": {
+      "version": 1,
+      "total_size": 33591100,
+      "tags": [
+        "manga",
+        "grayscale"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Manga/4x-Manga109Attempt-fp16.param",
+          "local_path": "other/Manga/4x-Manga109Attempt-fp16.param",
+          "size": 166580,
+          "sha256": "6b34402c8c156b5b9f2b14347d65ee03391492b07f5237bf3173596b56be4e46"
+        },
+        {
+          "repo_path": "models/other/Manga/4x-Manga109Attempt-fp16.bin",
+          "local_path": "other/Manga/4x-Manga109Attempt-fp16.bin",
+          "size": 33424520,
+          "sha256": "b0fdf54b381deae6156184d40a939b13e56e15861deb967ac8acd2afabb733e9"
+        }
+      ]
+    },
+    "other/Photo/4x-UltraSharp-fp16": {
+      "version": 1,
+      "total_size": 33591100,
+      "tags": [
+        "illustration",
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Photo/4x-UltraSharp-fp16.param",
+          "local_path": "other/Photo/4x-UltraSharp-fp16.param",
+          "size": 166580,
+          "sha256": "6b34402c8c156b5b9f2b14347d65ee03391492b07f5237bf3173596b56be4e46"
+        },
+        {
+          "repo_path": "models/other/Photo/4x-UltraSharp-fp16.bin",
+          "local_path": "other/Photo/4x-UltraSharp-fp16.bin",
+          "size": 33424520,
+          "sha256": "1229d5ba0b9458a61954e2de722ce645665ad979ea196d159bc58f8b0f38c396"
+        }
+      ]
+    },
+    "other/Photo/4x-UltraSharpV2_Lite-fp16": {
+      "version": 1,
+      "total_size": 14841648,
+      "tags": [
+        "photo",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Photo/4x-UltraSharpV2_Lite-fp16.param",
+          "local_path": "other/Photo/4x-UltraSharpV2_Lite-fp16.param",
+          "size": 35220,
+          "sha256": "1c286f323c8108ce53a838faaa6bdaf2eb75f7ea79219f6b0909bfdc246e4b29"
+        },
+        {
+          "repo_path": "models/other/Photo/4x-UltraSharpV2_Lite-fp16.bin",
+          "local_path": "other/Photo/4x-UltraSharpV2_Lite-fp16.bin",
+          "size": 14806428,
+          "sha256": "f15db9ad642871d3e45e53599df82d76be20e0a547587139b375556ff46f578b"
+        }
+      ]
+    },
+    "other/Photo/4x_foolhardy_Remacri-fp16": {
+      "version": 1,
+      "total_size": 33591100,
+      "tags": [
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/other/Photo/4x_foolhardy_Remacri-fp16.param",
+          "local_path": "other/Photo/4x_foolhardy_Remacri-fp16.param",
+          "size": 166580,
+          "sha256": "6b34402c8c156b5b9f2b14347d65ee03391492b07f5237bf3173596b56be4e46"
+        },
+        {
+          "repo_path": "models/other/Photo/4x_foolhardy_Remacri-fp16.bin",
+          "local_path": "other/Photo/4x_foolhardy_Remacri-fp16.bin",
+          "size": 33424520,
+          "sha256": "8ca7a37e8e0d323309ad7d4369980521a9bfc11e0fca97067f3571756a516adf"
+        }
+      ]
+    },
+    "realcugan/models-nose/up2x-no-denoise": {
+      "version": 1,
+      "total_size": 2554754,
+      "tags": [
+        "anime",
+        "illustration",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-nose/up2x-no-denoise.param",
+          "local_path": "realcugan/models-nose/up2x-no-denoise.param",
+          "size": 3346,
+          "sha256": "698dc5d61e78998db9cc8620e4509e8a1f2694eeb7ecffe9d41d14bd5ec59fa6"
+        },
+        {
+          "repo_path": "models/realcugan/models-nose/up2x-no-denoise.bin",
+          "local_path": "realcugan/models-nose/up2x-no-denoise.bin",
+          "size": 2551408,
+          "sha256": "2b6f4db8fdc04336ac68ba954b4cd3b280beb5e7b6b0bcd97f769accc512cf4a"
+        }
+      ]
+    },
+    "realcugan/models-pro/up2x-conservative": {
+      "version": 1,
+      "total_size": 2578470,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-pro/up2x-conservative.param",
+          "local_path": "realcugan/models-pro/up2x-conservative.param",
+          "size": 4822,
+          "sha256": "98bc044434b31a388627f66fcb816ba8213923a4c69eb346ba67e62ec21f6f4d"
+        },
+        {
+          "repo_path": "models/realcugan/models-pro/up2x-conservative.bin",
+          "local_path": "realcugan/models-pro/up2x-conservative.bin",
+          "size": 2573648,
+          "sha256": "087b4f1836a084f432752503c9e12246a4f8446cfa2c5c919fcf490961b5b4f1"
+        }
+      ]
+    },
+    "realcugan/models-pro/up2x-denoise3x": {
+      "version": 1,
+      "total_size": 2578470,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-pro/up2x-denoise3x.param",
+          "local_path": "realcugan/models-pro/up2x-denoise3x.param",
+          "size": 4822,
+          "sha256": "98bc044434b31a388627f66fcb816ba8213923a4c69eb346ba67e62ec21f6f4d"
+        },
+        {
+          "repo_path": "models/realcugan/models-pro/up2x-denoise3x.bin",
+          "local_path": "realcugan/models-pro/up2x-denoise3x.bin",
+          "size": 2573648,
+          "sha256": "815fe3bf3f14f010f4f7a26ab6d2c47330d80c789720639088ccfaf013cec651"
+        }
+      ]
+    },
+    "realcugan/models-pro/up2x-no-denoise": {
+      "version": 1,
+      "total_size": 2578470,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-pro/up2x-no-denoise.param",
+          "local_path": "realcugan/models-pro/up2x-no-denoise.param",
+          "size": 4822,
+          "sha256": "98bc044434b31a388627f66fcb816ba8213923a4c69eb346ba67e62ec21f6f4d"
+        },
+        {
+          "repo_path": "models/realcugan/models-pro/up2x-no-denoise.bin",
+          "local_path": "realcugan/models-pro/up2x-no-denoise.bin",
+          "size": 2573648,
+          "sha256": "d99abb3266d08b04aadd6008b8855eee06b78055f202c7b93fbf34ab8365cbc9"
+        }
+      ]
+    },
+    "realcugan/models-pro/up3x-conservative": {
+      "version": 1,
+      "total_size": 2581926,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-pro/up3x-conservative.param",
+          "local_path": "realcugan/models-pro/up3x-conservative.param",
+          "size": 4822,
+          "sha256": "6cea6ddc870dd6d16773ee78bdf32bc1bfc55eec2f8fa57d1d33a33ab3ffb6f6"
+        },
+        {
+          "repo_path": "models/realcugan/models-pro/up3x-conservative.bin",
+          "local_path": "realcugan/models-pro/up3x-conservative.bin",
+          "size": 2577104,
+          "sha256": "bda924012738fd82b13e5ef23feb051976be2803a0aba5651b7c4f99b5713436"
+        }
+      ]
+    },
+    "realcugan/models-pro/up3x-denoise3x": {
+      "version": 1,
+      "total_size": 2581926,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-pro/up3x-denoise3x.param",
+          "local_path": "realcugan/models-pro/up3x-denoise3x.param",
+          "size": 4822,
+          "sha256": "6cea6ddc870dd6d16773ee78bdf32bc1bfc55eec2f8fa57d1d33a33ab3ffb6f6"
+        },
+        {
+          "repo_path": "models/realcugan/models-pro/up3x-denoise3x.bin",
+          "local_path": "realcugan/models-pro/up3x-denoise3x.bin",
+          "size": 2577104,
+          "sha256": "01a32b0fbba96a60e7e83fbe351a1231f40a43fa9247f9695d7e0633d2f3a938"
+        }
+      ]
+    },
+    "realcugan/models-pro/up3x-no-denoise": {
+      "version": 1,
+      "total_size": 2581926,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-pro/up3x-no-denoise.param",
+          "local_path": "realcugan/models-pro/up3x-no-denoise.param",
+          "size": 4822,
+          "sha256": "6cea6ddc870dd6d16773ee78bdf32bc1bfc55eec2f8fa57d1d33a33ab3ffb6f6"
+        },
+        {
+          "repo_path": "models/realcugan/models-pro/up3x-no-denoise.bin",
+          "local_path": "realcugan/models-pro/up3x-no-denoise.bin",
+          "size": 2577104,
+          "sha256": "2f767e54d25fe4a9a8927783ecff36151504299c833cde85445b1986bbb44800"
+        }
+      ]
+    },
+    "realcugan/models-se/up2x-conservative": {
+      "version": 1,
+      "total_size": 2578466,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up2x-conservative.param",
+          "local_path": "realcugan/models-se/up2x-conservative.param",
+          "size": 4818,
+          "sha256": "91efac7489bf249f092faa3764e3a3d1d31ef290051e39f2afd2138c98ccce30"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up2x-conservative.bin",
+          "local_path": "realcugan/models-se/up2x-conservative.bin",
+          "size": 2573648,
+          "sha256": "91c72c136e7ff8556323d4449c5ceeff22d9829bf8463a01137cadb8d59b84a0"
+        }
+      ]
+    },
+    "realcugan/models-se/up2x-denoise1x": {
+      "version": 1,
+      "total_size": 2578466,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up2x-denoise1x.param",
+          "local_path": "realcugan/models-se/up2x-denoise1x.param",
+          "size": 4818,
+          "sha256": "91efac7489bf249f092faa3764e3a3d1d31ef290051e39f2afd2138c98ccce30"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up2x-denoise1x.bin",
+          "local_path": "realcugan/models-se/up2x-denoise1x.bin",
+          "size": 2573648,
+          "sha256": "09373c4fddfd2a57fb4af5e516eba1b4c9caa132fd52ffd01bcaefee543bf7f6"
+        }
+      ]
+    },
+    "realcugan/models-se/up2x-denoise2x": {
+      "version": 1,
+      "total_size": 2578466,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up2x-denoise2x.param",
+          "local_path": "realcugan/models-se/up2x-denoise2x.param",
+          "size": 4818,
+          "sha256": "91efac7489bf249f092faa3764e3a3d1d31ef290051e39f2afd2138c98ccce30"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up2x-denoise2x.bin",
+          "local_path": "realcugan/models-se/up2x-denoise2x.bin",
+          "size": 2573648,
+          "sha256": "47427a52badebfbd7bb6db97196a2844c553f7f2bb93c9527b26347bea0430e7"
+        }
+      ]
+    },
+    "realcugan/models-se/up2x-denoise3x": {
+      "version": 1,
+      "total_size": 2578466,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up2x-denoise3x.param",
+          "local_path": "realcugan/models-se/up2x-denoise3x.param",
+          "size": 4818,
+          "sha256": "91efac7489bf249f092faa3764e3a3d1d31ef290051e39f2afd2138c98ccce30"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up2x-denoise3x.bin",
+          "local_path": "realcugan/models-se/up2x-denoise3x.bin",
+          "size": 2573648,
+          "sha256": "610ebae63f388fe6f39615cc5f4eaeb038d5aa6ba8b299ba3b989f7f7a1a280a"
+        }
+      ]
+    },
+    "realcugan/models-se/up2x-no-denoise": {
+      "version": 1,
+      "total_size": 2578466,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up2x-no-denoise.param",
+          "local_path": "realcugan/models-se/up2x-no-denoise.param",
+          "size": 4818,
+          "sha256": "91efac7489bf249f092faa3764e3a3d1d31ef290051e39f2afd2138c98ccce30"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up2x-no-denoise.bin",
+          "local_path": "realcugan/models-se/up2x-no-denoise.bin",
+          "size": 2573648,
+          "sha256": "7f135a712830b16678cb8247b9517308c5f3858fca9b10e1c3ad5ef6e261de0c"
+        }
+      ]
+    },
+    "realcugan/models-se/up3x-conservative": {
+      "version": 1,
+      "total_size": 2581922,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up3x-conservative.param",
+          "local_path": "realcugan/models-se/up3x-conservative.param",
+          "size": 4818,
+          "sha256": "9e71ba0bce194f6a95422140c8caa25accbbfd9ec84a0cc08f7f4ec1e615a5a8"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up3x-conservative.bin",
+          "local_path": "realcugan/models-se/up3x-conservative.bin",
+          "size": 2577104,
+          "sha256": "8321c450efedcd94192196b03ddec19c2a023a5637df7208d49e9e0461560dff"
+        }
+      ]
+    },
+    "realcugan/models-se/up3x-denoise3x": {
+      "version": 1,
+      "total_size": 2581922,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up3x-denoise3x.param",
+          "local_path": "realcugan/models-se/up3x-denoise3x.param",
+          "size": 4818,
+          "sha256": "9e71ba0bce194f6a95422140c8caa25accbbfd9ec84a0cc08f7f4ec1e615a5a8"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up3x-denoise3x.bin",
+          "local_path": "realcugan/models-se/up3x-denoise3x.bin",
+          "size": 2577104,
+          "sha256": "fdb269034f7d6bf59be8fe1c03c43a75671af464e045a13870b24b649d64f1f6"
+        }
+      ]
+    },
+    "realcugan/models-se/up3x-no-denoise": {
+      "version": 1,
+      "total_size": 2581922,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up3x-no-denoise.param",
+          "local_path": "realcugan/models-se/up3x-no-denoise.param",
+          "size": 4818,
+          "sha256": "9e71ba0bce194f6a95422140c8caa25accbbfd9ec84a0cc08f7f4ec1e615a5a8"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up3x-no-denoise.bin",
+          "local_path": "realcugan/models-se/up3x-no-denoise.bin",
+          "size": 2577104,
+          "sha256": "e22e8e647b20eb0067cc46b9cf83bcb0893b2e77e83beaee0bedecf4c735f716"
+        }
+      ]
+    },
+    "realcugan/models-se/up4x-conservative": {
+      "version": 1,
+      "total_size": 2823426,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up4x-conservative.param",
+          "local_path": "realcugan/models-se/up4x-conservative.param",
+          "size": 5078,
+          "sha256": "63e8f6a5a57acb4b7678fd928612538ae7208c836223becdb66ffb82bd2aab9b"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up4x-conservative.bin",
+          "local_path": "realcugan/models-se/up4x-conservative.bin",
+          "size": 2818348,
+          "sha256": "1ffde324bf3444adade3e70ff4ff4eac7a4bfbf4c01b5aab4563a89e5cec16da"
+        }
+      ]
+    },
+    "realcugan/models-se/up4x-denoise3x": {
+      "version": 1,
+      "total_size": 2823426,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up4x-denoise3x.param",
+          "local_path": "realcugan/models-se/up4x-denoise3x.param",
+          "size": 5078,
+          "sha256": "63e8f6a5a57acb4b7678fd928612538ae7208c836223becdb66ffb82bd2aab9b"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up4x-denoise3x.bin",
+          "local_path": "realcugan/models-se/up4x-denoise3x.bin",
+          "size": 2818348,
+          "sha256": "1fe05d6066901d354bbbc0cb53fba6588ef7637e1ec9c3bce7546900484d0b35"
+        }
+      ]
+    },
+    "realcugan/models-se/up4x-no-denoise": {
+      "version": 1,
+      "total_size": 2823426,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realcugan/models-se/up4x-no-denoise.param",
+          "local_path": "realcugan/models-se/up4x-no-denoise.param",
+          "size": 5078,
+          "sha256": "63e8f6a5a57acb4b7678fd928612538ae7208c836223becdb66ffb82bd2aab9b"
+        },
+        {
+          "repo_path": "models/realcugan/models-se/up4x-no-denoise.bin",
+          "local_path": "realcugan/models-se/up4x-no-denoise.bin",
+          "size": 2818348,
+          "sha256": "aa3d9bda3f46bb48f709d874ccaf67877e94a2fd6cedca7dac5ccb3bf714e066"
+        }
+      ]
+    },
+    "realesrgan/realesr-animevideov3-x2": {
+      "version": 1,
+      "total_size": 1250584,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realesrgan/realesr-animevideov3-x2.param",
+          "local_path": "realesrgan/realesr-animevideov3-x2.param",
+          "size": 3216,
+          "sha256": "1393f7c0e885f9d15a0668329a13f695ebd0ea45791f46d28145d7934824d224"
+        },
+        {
+          "repo_path": "models/realesrgan/realesr-animevideov3-x2.bin",
+          "local_path": "realesrgan/realesr-animevideov3-x2.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d"
+        }
+      ]
+    },
+    "realesrgan/realesr-animevideov3-x3": {
+      "version": 1,
+      "total_size": 1250584,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realesrgan/realesr-animevideov3-x3.param",
+          "local_path": "realesrgan/realesr-animevideov3-x3.param",
+          "size": 3216,
+          "sha256": "584a43e429188c159ef8e42191ef5a5fd1d2e3b17398e5cee6089726dec879c7"
+        },
+        {
+          "repo_path": "models/realesrgan/realesr-animevideov3-x3.bin",
+          "local_path": "realesrgan/realesr-animevideov3-x3.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d"
+        }
+      ]
+    },
+    "realesrgan/realesr-animevideov3-x4": {
+      "version": 1,
+      "total_size": 1250487,
+      "tags": [
+        "anime",
+        "video",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realesrgan/realesr-animevideov3-x4.param",
+          "local_path": "realesrgan/realesr-animevideov3-x4.param",
+          "size": 3119,
+          "sha256": "157c0a10405f885d4c53ce76fe2ba731694bcd16ec90ab6b889335e384239682"
+        },
+        {
+          "repo_path": "models/realesrgan/realesr-animevideov3-x4.bin",
+          "local_path": "realesrgan/realesr-animevideov3-x4.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d"
+        }
+      ]
+    },
+    "realesrgan/realesrgan-x4plus-anime": {
+      "version": 1,
+      "total_size": 8974060,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realesrgan/realesrgan-x4plus-anime.param",
+          "local_path": "realesrgan/realesrgan-x4plus-anime.param",
+          "size": 30560,
+          "sha256": "d63c7e93c58ec5d0048ca1f0a995f40b2af17c2816a2e0a3b7172046d98795ec"
+        },
+        {
+          "repo_path": "models/realesrgan/realesrgan-x4plus-anime.bin",
+          "local_path": "realesrgan/realesrgan-x4plus-anime.bin",
+          "size": 8943500,
+          "sha256": "fe01c269cfd10cdef8e018ab66ebe750cf79c7af4d1f9c16c737e1295229bacc"
+        }
+      ]
+    },
+    "realesrgan/realesrgan-x4plus": {
+      "version": 1,
+      "total_size": 33541550,
+      "tags": [
+        "photo",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realesrgan/realesrgan-x4plus.param",
+          "local_path": "realesrgan/realesrgan-x4plus.param",
+          "size": 117030,
+          "sha256": "c8a066c12541a1ef01ba90fddd90688278bdc11536847699239be29225015bc8"
+        },
+        {
+          "repo_path": "models/realesrgan/realesrgan-x4plus.bin",
+          "local_path": "realesrgan/realesrgan-x4plus.bin",
+          "size": 33424520,
+          "sha256": "713ee713b0353afaa27976f0563a64a5043bd70b9bd8936c2e26e25ebcdbcddf"
+        }
+      ]
+    },
+    "realsr/models-DF2K/x4": {
+      "version": 1,
+      "total_size": 33541514,
+      "tags": [
+        "photo"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realsr/models-DF2K/x4.param",
+          "local_path": "realsr/models-DF2K/x4.param",
+          "size": 116994,
+          "sha256": "e67d72f615ab8018ac62aca42755fbe247ebb62d34f51431172e305c1ef8c2dd"
+        },
+        {
+          "repo_path": "models/realsr/models-DF2K/x4.bin",
+          "local_path": "realsr/models-DF2K/x4.bin",
+          "size": 33424520,
+          "sha256": "a3f5eb53906ef54d5c5d125b2c9dd5f570d9dbb779e3d934df14b5375fd923c1"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise0_model": {
+      "version": 1,
+      "total_size": 2774860,
+      "tags": [
+        "anime",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise0_model.param",
+          "local_path": "waifu2x/models-cunet/noise0_model.param",
+          "size": 7292,
+          "sha256": "8fda717f004e75f02e4eaf9901bd37301fa51b1f5cd80d53a466a274406595d3"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise0_model.bin",
+          "local_path": "waifu2x/models-cunet/noise0_model.bin",
+          "size": 2767568,
+          "sha256": "b15c356a36bcbf6fb8c2f1404ca016fd917d4e45426bcf41f7a3867022fdd7b0"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise0_scale2.0x_model": {
+      "version": 1,
+      "total_size": 2783710,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise0_scale2.0x_model.param",
+          "local_path": "waifu2x/models-cunet/noise0_scale2.0x_model.param",
+          "size": 7310,
+          "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise0_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-cunet/noise0_scale2.0x_model.bin",
+          "size": 2776400,
+          "sha256": "5329a9375c9cfb64a60a2903fd8ae6e2851d9b069556bf025dbab9d0216fb27c"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise1_model": {
+      "version": 1,
+      "total_size": 2774860,
+      "tags": [
+        "anime",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise1_model.param",
+          "local_path": "waifu2x/models-cunet/noise1_model.param",
+          "size": 7292,
+          "sha256": "8fda717f004e75f02e4eaf9901bd37301fa51b1f5cd80d53a466a274406595d3"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise1_model.bin",
+          "local_path": "waifu2x/models-cunet/noise1_model.bin",
+          "size": 2767568,
+          "sha256": "3407cb87c2503cbd69f8a6703b31bc4949a72080a3e1b1e536dba8bdbfad934f"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise1_scale2.0x_model": {
+      "version": 1,
+      "total_size": 2783710,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise1_scale2.0x_model.param",
+          "local_path": "waifu2x/models-cunet/noise1_scale2.0x_model.param",
+          "size": 7310,
+          "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise1_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-cunet/noise1_scale2.0x_model.bin",
+          "size": 2776400,
+          "sha256": "862c0e40f3df956ff57bd4d168c85dea5d375b614077fdddd3ac8cfdb9a686da"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise2_model": {
+      "version": 1,
+      "total_size": 2774860,
+      "tags": [
+        "anime",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise2_model.param",
+          "local_path": "waifu2x/models-cunet/noise2_model.param",
+          "size": 7292,
+          "sha256": "8fda717f004e75f02e4eaf9901bd37301fa51b1f5cd80d53a466a274406595d3"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise2_model.bin",
+          "local_path": "waifu2x/models-cunet/noise2_model.bin",
+          "size": 2767568,
+          "sha256": "b45d5febeb56166b7aff055cb0fbb87647dae528968f97d838dfd7ce0b7117f4"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise2_scale2.0x_model": {
+      "version": 1,
+      "total_size": 2783710,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise2_scale2.0x_model.param",
+          "local_path": "waifu2x/models-cunet/noise2_scale2.0x_model.param",
+          "size": 7310,
+          "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise2_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-cunet/noise2_scale2.0x_model.bin",
+          "size": 2776400,
+          "sha256": "5c836e6ae022636cdd5590fbb66dbca2a5fc20bbf8e628884c3612ef72d51858"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise3_model": {
+      "version": 1,
+      "total_size": 2774860,
+      "tags": [
+        "anime",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise3_model.param",
+          "local_path": "waifu2x/models-cunet/noise3_model.param",
+          "size": 7292,
+          "sha256": "8fda717f004e75f02e4eaf9901bd37301fa51b1f5cd80d53a466a274406595d3"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise3_model.bin",
+          "local_path": "waifu2x/models-cunet/noise3_model.bin",
+          "size": 2767568,
+          "sha256": "cd3d2440673d28d7a20aa6428a2a79e1c5e733f21de0a66785958f98d6994926"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/noise3_scale2.0x_model": {
+      "version": 1,
+      "total_size": 2783710,
+      "tags": [
+        "anime",
+        "illustration",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise3_scale2.0x_model.param",
+          "local_path": "waifu2x/models-cunet/noise3_scale2.0x_model.param",
+          "size": 7310,
+          "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/noise3_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-cunet/noise3_scale2.0x_model.bin",
+          "size": 2776400,
+          "sha256": "f42c18610fecb14a40f75cca9b9276a6889689d5937a4f75f0c2b21bde7e49ed"
+        }
+      ]
+    },
+    "waifu2x/models-cunet/scale2.0x_model": {
+      "version": 1,
+      "total_size": 2783710,
+      "tags": [
+        "anime",
+        "illustration"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-cunet/scale2.0x_model.param",
+          "local_path": "waifu2x/models-cunet/scale2.0x_model.param",
+          "size": 7310,
+          "sha256": "9b06073e039ca93d5bd79f6bb42016cd98d5bdefa0e9761df6b22b844c39965f"
+        },
+        {
+          "repo_path": "models/waifu2x/models-cunet/scale2.0x_model.bin",
+          "local_path": "waifu2x/models-cunet/scale2.0x_model.bin",
+          "size": 2776400,
+          "sha256": "d82ed30207fd07e1c16726a9ca838ce44e6e25a105b0278c7ca681516ee0e18e"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_anime_style_art_rgb/noise0_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "anime",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise0_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise0_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise0_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise0_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "e1d2c4d91be98e72c0d48d08626cbe7d879aa2b80f740133dcc0d860eabb4189"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_anime_style_art_rgb/noise1_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "anime",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise1_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise1_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise1_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise1_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "536fd7070b023463d30bd105f675acf301760dce539f2fb974bd06906045514f"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_anime_style_art_rgb/noise2_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "anime",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise2_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise2_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise2_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise2_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "435f9082425c4520d3586757411ac409b1d67e428ed37ec571feb06f823e245e"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_anime_style_art_rgb/noise3_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "anime",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise3_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise3_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/noise3_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/noise3_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "3e783a9117d4564fbd0cc376375b29d7eb05bd2e457f748898e82eefb1ace2f1"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_anime_style_art_rgb/scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "anime",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_anime_style_art_rgb/scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_anime_style_art_rgb/scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "27d880903ff81390a3b4a900b67af3381c465279e34297546c9a58781855f7ef"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_photo/noise0_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "photo",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise0_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_photo/noise0_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise0_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_photo/noise0_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "fbfc8d57e4333748c9c6db2ec4d5454c98cd1c6aa53289f2989c3bdb4e84b673"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_photo/noise1_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "photo",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise1_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_photo/noise1_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise1_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_photo/noise1_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "9f8ce2c4df1ed862a7441e3b49ad965b8e34aaa6d87c1cad52a1768210fdfee6"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_photo/noise2_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "photo",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise2_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_photo/noise2_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise2_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_photo/noise2_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "432ca8f62ffc4873794a399ded70b17af23aa870b25e5ddba76f029b7ce14c2b"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_photo/noise3_scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "photo",
+        "fast",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise3_scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_photo/noise3_scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/noise3_scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_photo/noise3_scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "a24379eb4e954005da1804223f428e67340e3f0037e4f7b9f568f0d0f20e9f20"
+        }
+      ]
+    },
+    "waifu2x/models-upconv_7_photo/scale2.0x_model": {
+      "version": 1,
+      "total_size": 1107305,
+      "tags": [
+        "photo",
+        "fast"
+      ],
+      "files": [
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/scale2.0x_model.param",
+          "local_path": "waifu2x/models-upconv_7_photo/scale2.0x_model.param",
+          "size": 1057,
+          "sha256": "66da0db6342450b9c9c5dd1a05d20245bec4dca7878b8b57ca7bcfc5be1807c9"
+        },
+        {
+          "repo_path": "models/waifu2x/models-upconv_7_photo/scale2.0x_model.bin",
+          "local_path": "waifu2x/models-upconv_7_photo/scale2.0x_model.bin",
+          "size": 1106248,
+          "sha256": "25a2bb25b29e43e63179aac216cd87690791243a436328506d4ef9fca88ee962"
+        }
+      ]
+    }
+  }
+}
