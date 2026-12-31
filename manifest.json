@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026.12.27.1",
-  "generated_at": "2026-12-27T09:19:17Z",
+  "catalog_version": "2026.12.31.1",
+  "generated_at": "2026-12-31T13:47:02Z",
   "models_root": "models",
   "models": {
     "ClearReality/4x-ClearRealityV1-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 864909,
       "tags": [
@@ -27,6 +28,7 @@
       ]
     },
     "ClearReality/4x-ClearRealityV1_Soft-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 864909,
       "tags": [
@@ -49,6 +51,7 @@
       ]
     },
     "NMKD/4x_NMKD-Siax_200k-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590099,
       "tags": [
@@ -70,6 +73,7 @@
       ]
     },
     "NMKD/4x_NMKD-Superscale-SP_178000_G-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590099,
       "tags": [
@@ -91,6 +95,7 @@
       ]
     },
     "ani4k/2x_Ani4Kv2_G6i2_Compact_107500": {
+      "task": "sr",
       "version": 1,
       "total_size": 1209224,
       "tags": [
@@ -114,6 +119,7 @@
       ]
     },
     "ani4k/2x_Ani4Kv2_G6i2_UltraCompact_105K": {
+      "task": "sr",
       "version": 1,
       "total_size": 613848,
       "tags": [
@@ -137,6 +143,7 @@
       ]
     },
     "apisr/2x_APISR_RRDB_GAN_generator": {
+      "task": "sr",
       "version": 1,
       "total_size": 8980621,
       "tags": [
@@ -160,6 +167,7 @@
       ]
     },
     "apisr/4x_APISR_RRDB_GAN_generator": {
+      "task": "sr",
       "version": 1,
       "total_size": 8970183,
       "tags": [
@@ -183,6 +191,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_Compact": {
+      "task": "sr",
       "version": 1,
       "total_size": 1209296,
       "tags": [
@@ -206,6 +215,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_SuperUltraCompact": {
+      "task": "sr",
       "version": 1,
       "total_size": 93351,
       "tags": [
@@ -229,6 +239,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_HD_V3Sharp1_UltraCompact": {
+      "task": "sr",
       "version": 1,
       "total_size": 613920,
       "tags": [
@@ -252,6 +263,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_HD_V3_Compact": {
+      "task": "sr",
       "version": 1,
       "total_size": 1209296,
       "tags": [
@@ -275,6 +287,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_HD_V3_SuperUltraCompact": {
+      "task": "sr",
       "version": 1,
       "total_size": 93351,
       "tags": [
@@ -298,6 +311,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_HD_V3_UltraCompact": {
+      "task": "sr",
       "version": 1,
       "total_size": 613920,
       "tags": [
@@ -321,6 +335,7 @@
       ]
     },
     "janai/Anime/2x_AnimeJaNai_SD_V1beta34_Compact": {
+      "task": "sr",
       "version": 1,
       "total_size": 1209296,
       "tags": [
@@ -345,6 +360,7 @@
       ]
     },
     "janai/Illustration/2x_IllustrationJaNai_V1_ESRGAN_120k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -366,6 +382,7 @@
       ]
     },
     "janai/Illustration/2x_IllustrationJaNai_V3denoise_SPAN_S_30k_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 829362,
       "tags": [
@@ -389,6 +406,7 @@
       ]
     },
     "janai/Illustration/2x_IllustrationJaNai_V3detail_SPAN_S_40k_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 829362,
       "tags": [
@@ -411,6 +429,7 @@
       ]
     },
     "janai/Illustration/4x_IllustrationJaNai_V1_ESRGAN_135k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -432,6 +451,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_1200p_V1_ESRGAN_70k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -454,6 +474,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_1300p_V1_ESRGAN_75k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -476,6 +497,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_1400p_V1_ESRGAN_70k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -498,6 +520,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_1500p_V1_ESRGAN_90k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -520,6 +543,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_1600p_V1_ESRGAN_90k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -542,6 +566,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_1920p_V1_ESRGAN_70k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -564,6 +589,7 @@
       ]
     },
     "janai/Manga/2x_MangaJaNai_2048p_V1_ESRGAN_95k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33497082,
       "tags": [
@@ -586,6 +612,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_1200p_V1_ESRGAN_70k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -608,6 +635,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_1300p_V1_ESRGAN_75k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -630,6 +658,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_1400p_V1_ESRGAN_105k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -652,6 +681,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_1500p_V1_ESRGAN_105k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -674,6 +704,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_1600p_V1_ESRGAN_70k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -696,6 +727,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_1920p_V1_ESRGAN_105k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -718,6 +750,7 @@
       ]
     },
     "janai/Manga/4x_MangaJaNai_2048p_V1_ESRGAN_70k": {
+      "task": "sr",
       "version": 1,
       "total_size": 33486673,
       "tags": [
@@ -740,6 +773,7 @@
       ]
     },
     "nomos/4xNomos2_realplksr_dysample_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 14868298,
       "tags": [
@@ -761,6 +795,7 @@
       ]
     },
     "nomos/4xNomos8kSC_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590138,
       "tags": [
@@ -782,6 +817,7 @@
       ]
     },
     "nomos/4xNomos8k_span_otf_medium_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 864909,
       "tags": [
@@ -804,6 +840,7 @@
       ]
     },
     "nomos/4xNomos8k_span_otf_strong_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 864909,
       "tags": [
@@ -827,6 +864,7 @@
       ]
     },
     "nomos/4xNomos8k_span_otf_weak_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 864909,
       "tags": [
@@ -849,6 +887,7 @@
       ]
     },
     "nomos/4xNomosWebPhoto_esrgan_fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590138,
       "tags": [
@@ -871,6 +910,7 @@
       ]
     },
     "other/Anime/2x-AnimeSharpV4_RCAN-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 31125224,
       "tags": [
@@ -893,6 +933,7 @@
       ]
     },
     "other/Anime/2x_ModernSpanimationV2-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 829362,
       "tags": [
@@ -916,6 +957,7 @@
       ]
     },
     "other/Anime/4x-AnimeSharp-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590099,
       "tags": [
@@ -938,6 +980,7 @@
       ]
     },
     "other/Manga/4x-Manga109Attempt-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590099,
       "tags": [
@@ -960,6 +1003,7 @@
       ]
     },
     "other/Photo/4x-UltraSharp-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590099,
       "tags": [
@@ -982,6 +1026,7 @@
       ]
     },
     "other/Photo/4x-UltraSharpV2_Lite-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 14841247,
       "tags": [
@@ -1004,6 +1049,7 @@
       ]
     },
     "other/Photo/4x_foolhardy_Remacri-fp16": {
+      "task": "sr",
       "version": 1,
       "total_size": 33590099,
       "tags": [
@@ -1025,6 +1071,7 @@
       ]
     },
     "realcugan/models-nose/up2x-no-denoise": {
+      "task": "sr",
       "version": 1,
       "total_size": 2554717,
       "tags": [
@@ -1048,6 +1095,7 @@
       ]
     },
     "realcugan/models-pro/up2x-conservative": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578413,
       "tags": [
@@ -1070,6 +1118,7 @@
       ]
     },
     "realcugan/models-pro/up2x-denoise3x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578413,
       "tags": [
@@ -1093,6 +1142,7 @@
       ]
     },
     "realcugan/models-pro/up2x-no-denoise": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578413,
       "tags": [
@@ -1115,6 +1165,7 @@
       ]
     },
     "realcugan/models-pro/up3x-conservative": {
+      "task": "sr",
       "version": 1,
       "total_size": 2581869,
       "tags": [
@@ -1137,6 +1188,7 @@
       ]
     },
     "realcugan/models-pro/up3x-denoise3x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2581869,
       "tags": [
@@ -1160,6 +1212,7 @@
       ]
     },
     "realcugan/models-pro/up3x-no-denoise": {
+      "task": "sr",
       "version": 1,
       "total_size": 2581869,
       "tags": [
@@ -1182,6 +1235,7 @@
       ]
     },
     "realcugan/models-se/up2x-conservative": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578409,
       "tags": [
@@ -1204,6 +1258,7 @@
       ]
     },
     "realcugan/models-se/up2x-denoise1x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578409,
       "tags": [
@@ -1227,6 +1282,7 @@
       ]
     },
     "realcugan/models-se/up2x-denoise2x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578409,
       "tags": [
@@ -1250,6 +1306,7 @@
       ]
     },
     "realcugan/models-se/up2x-denoise3x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578409,
       "tags": [
@@ -1273,6 +1330,7 @@
       ]
     },
     "realcugan/models-se/up2x-no-denoise": {
+      "task": "sr",
       "version": 1,
       "total_size": 2578409,
       "tags": [
@@ -1295,6 +1353,7 @@
       ]
     },
     "realcugan/models-se/up3x-conservative": {
+      "task": "sr",
       "version": 1,
       "total_size": 2581865,
       "tags": [
@@ -1317,6 +1376,7 @@
       ]
     },
     "realcugan/models-se/up3x-denoise3x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2581865,
       "tags": [
@@ -1340,6 +1400,7 @@
       ]
     },
     "realcugan/models-se/up3x-no-denoise": {
+      "task": "sr",
       "version": 1,
       "total_size": 2581865,
       "tags": [
@@ -1362,6 +1423,7 @@
       ]
     },
     "realcugan/models-se/up4x-conservative": {
+      "task": "sr",
       "version": 1,
       "total_size": 2823366,
       "tags": [
@@ -1384,6 +1446,7 @@
       ]
     },
     "realcugan/models-se/up4x-denoise3x": {
+      "task": "sr",
       "version": 1,
       "total_size": 2823366,
       "tags": [
@@ -1407,6 +1470,7 @@
       ]
     },
     "realcugan/models-se/up4x-no-denoise": {
+      "task": "sr",
       "version": 1,
       "total_size": 2823366,
       "tags": [
@@ -1429,6 +1493,7 @@
       ]
     },
     "realesrgan/realesr-animevideov3-x2": {
+      "task": "sr",
       "version": 1,
       "total_size": 1250541,
       "tags": [
@@ -1452,6 +1517,7 @@
       ]
     },
     "realesrgan/realesr-animevideov3-x3": {
+      "task": "sr",
       "version": 1,
       "total_size": 1250541,
       "tags": [
@@ -1475,6 +1541,7 @@
       ]
     },
     "realesrgan/realesr-animevideov3-x4": {
+      "task": "sr",
       "version": 1,
       "total_size": 1250445,
       "tags": [
@@ -1497,7 +1564,31 @@
         }
       ]
     },
+    "realesrgan/realesrgan-x4plus": {
+      "task": "sr",
+      "version": 1,
+      "total_size": 33540549,
+      "tags": [
+        "photo",
+        "denoise"
+      ],
+      "files": [
+        {
+          "repo_path": "models/realesrgan/realesrgan-x4plus.param",
+          "local_path": "realesrgan/realesrgan-x4plus.param",
+          "size": 116029,
+          "sha256": "35330ececcea33b6c397a72548e788d5d53becee4734c50b7fada36e89f10a86"
+        },
+        {
+          "repo_path": "models/realesrgan/realesrgan-x4plus.bin",
+          "local_path": "realesrgan/realesrgan-x4plus.bin",
+          "size": 33424520,
+          "sha256": "713ee713b0353afaa27976f0563a64a5043bd70b9bd8936c2e26e25ebcdbcddf"
+        }
+      ]
+    },
     "realesrgan/realesrgan-x4plus-anime": {
+      "task": "sr",
       "version": 1,
       "total_size": 8973790,
       "tags": [
@@ -1520,29 +1611,8 @@
         }
       ]
     },
-    "realesrgan/realesrgan-x4plus": {
-      "version": 1,
-      "total_size": 33540549,
-      "tags": [
-        "photo",
-        "denoise"
-      ],
-      "files": [
-        {
-          "repo_path": "models/realesrgan/realesrgan-x4plus.param",
-          "local_path": "realesrgan/realesrgan-x4plus.param",
-          "size": 116029,
-          "sha256": "35330ececcea33b6c397a72548e788d5d53becee4734c50b7fada36e89f10a86"
-        },
-        {
-          "repo_path": "models/realesrgan/realesrgan-x4plus.bin",
-          "local_path": "realesrgan/realesrgan-x4plus.bin",
-          "size": 33424520,
-          "sha256": "713ee713b0353afaa27976f0563a64a5043bd70b9bd8936c2e26e25ebcdbcddf"
-        }
-      ]
-    },
     "realsr/models-DF2K/x4": {
+      "task": "sr",
       "version": 1,
       "total_size": 33540513,
       "tags": [
@@ -1564,6 +1634,7 @@
       ]
     },
     "waifu2x/models-cunet/noise0_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2774799,
       "tags": [
@@ -1586,6 +1657,7 @@
       ]
     },
     "waifu2x/models-cunet/noise0_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2783649,
       "tags": [
@@ -1609,6 +1681,7 @@
       ]
     },
     "waifu2x/models-cunet/noise1_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2774799,
       "tags": [
@@ -1631,6 +1704,7 @@
       ]
     },
     "waifu2x/models-cunet/noise1_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2783649,
       "tags": [
@@ -1654,6 +1728,7 @@
       ]
     },
     "waifu2x/models-cunet/noise2_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2774799,
       "tags": [
@@ -1676,6 +1751,7 @@
       ]
     },
     "waifu2x/models-cunet/noise2_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2783649,
       "tags": [
@@ -1699,6 +1775,7 @@
       ]
     },
     "waifu2x/models-cunet/noise3_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2774799,
       "tags": [
@@ -1721,6 +1798,7 @@
       ]
     },
     "waifu2x/models-cunet/noise3_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2783649,
       "tags": [
@@ -1744,6 +1822,7 @@
       ]
     },
     "waifu2x/models-cunet/scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 2783649,
       "tags": [
@@ -1766,6 +1845,7 @@
       ]
     },
     "waifu2x/models-upconv_7_anime_style_art_rgb/noise0_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1789,6 +1869,7 @@
       ]
     },
     "waifu2x/models-upconv_7_anime_style_art_rgb/noise1_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1812,6 +1893,7 @@
       ]
     },
     "waifu2x/models-upconv_7_anime_style_art_rgb/noise2_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1835,6 +1917,7 @@
       ]
     },
     "waifu2x/models-upconv_7_anime_style_art_rgb/noise3_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1858,6 +1941,7 @@
       ]
     },
     "waifu2x/models-upconv_7_anime_style_art_rgb/scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1880,6 +1964,7 @@
       ]
     },
     "waifu2x/models-upconv_7_photo/noise0_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1903,6 +1988,7 @@
       ]
     },
     "waifu2x/models-upconv_7_photo/noise1_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1926,6 +2012,7 @@
       ]
     },
     "waifu2x/models-upconv_7_photo/noise2_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1949,6 +2036,7 @@
       ]
     },
     "waifu2x/models-upconv_7_photo/noise3_scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [
@@ -1972,6 +2060,7 @@
       ]
     },
     "waifu2x/models-upconv_7_photo/scale2.0x_model": {
+      "task": "sr",
       "version": 1,
       "total_size": 1107295,
       "tags": [

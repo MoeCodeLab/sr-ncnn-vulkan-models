@@ -1,10 +1,12 @@
 """Generate or verify ``manifest.json`` for ``sr-ncnn-vulkan-models``.
 
-Scans ``models/`` for ``.param`` / ``.bin`` pairs, computes exact byte sizes and
-SHA-256 digests, attaches top-level scenario ``tags`` (aligned with
-``sr-vulkan/MODELS.md``), merges optional ``extra_models.json`` registration
-metadata for non-built-in models, and preserves per-model integer version
-numbers whenever a model's weight files have not changed.
+Scans ``models/`` for ``.param`` / ``.bin`` pairs (single-pair SR models and
+directory-bundled VFI/RIFE models under ``models/rife/<model_name>/``),
+computes exact byte sizes and SHA-256 digests, attaches ``task`` (``"sr"`` or
+``"vfi"``) and scenario ``tags`` (aligned with ``sr-vulkan/MODELS.md``), merges
+optional ``extra_models.json`` registration metadata for non-built-in models,
+and preserves per-model integer version numbers whenever a model's weight files
+have not changed.
 """
 
 from __future__ import annotations
@@ -20,7 +22,18 @@ from typing import Any
 SCHEMA_VERSION = 1
 MODELS_ROOT_REL = "models"
 EXTRA_MODELS_FILE = "extra_models.json"
-VALID_ENGINES = frozenset({"waifu2x", "realcugan", "realsr", "realesrgan"})
+SR_ENGINES = frozenset({"waifu2x", "realcugan", "realsr", "realesrgan"})
+VFI_ENGINES = frozenset({"rife"})
+VALID_ENGINES = SR_ENGINES | VFI_ENGINES
+VALID_RIFE_VERSIONS = frozenset({"v1", "v2", "v3", "v4"})
+SR_ONLY_FIELDS = frozenset({"scale", "prepadding", "noise"})
+RIFE_ONLY_FIELDS = frozenset({"rife_version", "supports_timestep", "supports_uhd", "padding"})
+# Top-level subdirectories under models/ where each model is a directory containing
+# one or more .param/.bin pairs (e.g. models/rife/rife-v4.25/flownet.{param,bin}
+# or models/rife/rife-v2.3/{flownet,contextnet,fusionnet}.{param,bin}).
+DIRECTORY_MODEL_TASKS: dict[str, str] = {
+    "rife": "vfi",
+}
 TAG_ORDER: tuple[str, ...] = (
     "anime",
     "manga",
@@ -28,10 +41,31 @@ TAG_ORDER: tuple[str, ...] = (
     "photo",
     "grayscale",
     "video",
+    "vfi",
     "fast",
     "denoise",
     "auto",
 )
+
+
+def _engine_task(engine: str) -> str:
+    return "vfi" if engine in VFI_ENGINES else "sr"
+
+
+def _parse_bool(value: Any, *, field: str, stem: str, source_name: str) -> bool:
+    if not isinstance(value, bool):
+        raise ValueError(
+            f"Invalid {field} for {stem!r} in {source_name}: expected boolean, got {value!r}"
+        )
+    return value
+
+
+def _parse_int(value: Any, *, field: str, stem: str, source_name: str) -> int:
+    if isinstance(value, bool) or not isinstance(value, int):
+        raise ValueError(
+            f"Invalid {field} for {stem!r} in {source_name}: expected integer, got {value!r}"
+        )
+    return value
 
 
 def normalize_tags(raw_tags: list[str] | tuple[str, ...]) -> list[str]:
@@ -114,6 +148,12 @@ def infer_tags_for_stem(stem: str) -> list[str]:
             _add("photo", "denoise")
     elif lower.startswith("realsr/"):
         _add("photo")
+    elif lower.startswith("rife/"):
+        _add("video", "vfi")
+        if "anime" in fname:
+            _add("anime")
+        if "lite" in fname or "fast" in fname:
+            _add("fast")
     elif lower.startswith("waifu2x/models-upconv_7_photo/"):
         _add("photo", "fast")
         if fname.startswith("noise"):
@@ -178,26 +218,92 @@ def _load_extra_models(path: Path) -> dict[str, dict[str, Any]]:
                 f"Invalid engine for {stem!r} in {path.name}: {engine!r} "
                 f"(expected one of {sorted(VALID_ENGINES)})"
             )
-        scale = int(meta.get("scale", 0))
-        if scale < 1 or scale > 8:
-            raise ValueError(f"Invalid scale for {stem!r} in {path.name}: {scale}")
 
-        prepadding = int(meta.get("prepadding", -1))
-        if prepadding < -1:
-            raise ValueError(f"Invalid prepadding for {stem!r} in {path.name}: {prepadding}")
-
-        noise = int(meta.get("noise", -1))
-        if noise < -1:
-            raise ValueError(f"Invalid noise for {stem!r} in {path.name}: {noise}")
+        expected_task = _engine_task(engine)
+        raw_task = meta.get("task")
+        if raw_task is not None:
+            task_str = str(raw_task).strip().lower()
+            if task_str != expected_task:
+                raise ValueError(
+                    f"Task mismatch for {stem!r} in {path.name}: "
+                    f"task={task_str!r} conflicts with engine={engine!r} (expected {expected_task!r})"
+                )
 
         display_name = str(meta.get("display_name", "") or "").strip() or Path(stem).name
         entry: dict[str, Any] = {
             "display_name": display_name,
             "engine": engine,
-            "scale": scale,
-            "prepadding": prepadding,
-            "noise": noise,
         }
+
+        if engine in SR_ENGINES:
+            bad_fields = sorted(RIFE_ONLY_FIELDS & set(meta))
+            if bad_fields:
+                raise ValueError(
+                    f"RIFE-only fields {bad_fields} are not allowed for SR engine {engine!r} "
+                    f"on {stem!r} in {path.name}"
+                )
+            scale = _parse_int(meta.get("scale", 0), field="scale", stem=stem, source_name=path.name)
+            if scale < 1 or scale > 8:
+                raise ValueError(f"Invalid scale for {stem!r} in {path.name}: {scale}")
+
+            prepadding = _parse_int(
+                meta.get("prepadding", -1), field="prepadding", stem=stem, source_name=path.name
+            )
+            if prepadding < -1:
+                raise ValueError(f"Invalid prepadding for {stem!r} in {path.name}: {prepadding}")
+
+            noise = _parse_int(meta.get("noise", -1), field="noise", stem=stem, source_name=path.name)
+            if noise < -1:
+                raise ValueError(f"Invalid noise for {stem!r} in {path.name}: {noise}")
+
+            entry["scale"] = scale
+            entry["prepadding"] = prepadding
+            entry["noise"] = noise
+        elif engine == "rife":
+            bad_fields = sorted(SR_ONLY_FIELDS & set(meta))
+            if bad_fields:
+                raise ValueError(
+                    f"SR-only fields {bad_fields} are not allowed for engine 'rife' "
+                    f"on {stem!r} in {path.name}"
+                )
+            rife_version = str(meta.get("rife_version", "") or "").strip().lower()
+            if rife_version not in VALID_RIFE_VERSIONS:
+                raise ValueError(
+                    f"Invalid rife_version for {stem!r} in {path.name}: {rife_version!r} "
+                    f"(expected one of {sorted(VALID_RIFE_VERSIONS)})"
+                )
+            if "supports_timestep" in meta:
+                supports_timestep = _parse_bool(
+                    meta["supports_timestep"],
+                    field="supports_timestep",
+                    stem=stem,
+                    source_name=path.name,
+                )
+            else:
+                supports_timestep = rife_version == "v4"
+
+            if "supports_uhd" in meta:
+                supports_uhd = _parse_bool(
+                    meta["supports_uhd"],
+                    field="supports_uhd",
+                    stem=stem,
+                    source_name=path.name,
+                )
+            else:
+                supports_uhd = True
+
+            entry["rife_version"] = rife_version
+            entry["supports_timestep"] = supports_timestep
+            entry["supports_uhd"] = supports_uhd
+
+            if meta.get("padding") is not None:
+                padding = _parse_int(
+                    meta["padding"], field="padding", stem=stem, source_name=path.name
+                )
+                if padding < 0:
+                    raise ValueError(f"Invalid padding for {stem!r} in {path.name}: {padding}")
+                entry["padding"] = padding
+
         min_ver = str(meta.get("min_sr_vulkan_version", "") or "").strip()
         if min_ver:
             entry["min_sr_vulkan_version"] = min_ver
@@ -259,6 +365,7 @@ def build_manifest(
         key=lambda p: p.relative_to(models_root).as_posix(),
     )
     seen_bins: set[Path] = set()
+    grouped_pairs: dict[str, tuple[str, list[tuple[Path, Path]]]] = {}
 
     for param_path in param_files:
         bin_path = param_path.with_suffix(".bin")
@@ -273,23 +380,47 @@ def build_manifest(
             )
         seen_bins.add(bin_path.resolve())
 
-        rel_stem = param_path.relative_to(models_root).with_suffix("").as_posix()
+        rel_param = param_path.relative_to(models_root)
+        top_dir = rel_param.parts[0].lower() if len(rel_param.parts) > 1 else ""
+        if top_dir in DIRECTORY_MODEL_TASKS:
+            task = DIRECTORY_MODEL_TASKS[top_dir]
+            rel_parent = param_path.parent.relative_to(models_root)
+            if len(rel_parent.parts) < 2:
+                raise ValueError(
+                    f"Directory-bundled {task!r} model files must be placed inside a model "
+                    f"subdirectory (e.g. {MODELS_ROOT_REL}/{top_dir}/<model_name>/): "
+                    f"{param_path.relative_to(repo_root).as_posix()}"
+                )
+            model_key = rel_parent.as_posix()
+        else:
+            task = "sr"
+            model_key = rel_param.with_suffix("").as_posix()
+
+        bucket = grouped_pairs.get(model_key)
+        if bucket is None:
+            grouped_pairs[model_key] = (task, [(param_path, bin_path)])
+        else:
+            bucket[1].append((param_path, bin_path))
+
+    for model_key in sorted(grouped_pairs):
+        task, pair_list = grouped_pairs[model_key]
         files: list[dict[str, Any]] = []
         total_size = 0
-        for file_path in (param_path, bin_path):
-            size = file_path.stat().st_size
-            total_size += size
-            files.append(
-                {
-                    "repo_path": file_path.relative_to(repo_root).as_posix(),
-                    "local_path": file_path.relative_to(models_root).as_posix(),
-                    "size": size,
-                    "sha256": _sha256_file(file_path),
-                }
-            )
+        for param_path, bin_path in pair_list:
+            for file_path in (param_path, bin_path):
+                size = file_path.stat().st_size
+                total_size += size
+                files.append(
+                    {
+                        "repo_path": file_path.relative_to(repo_root).as_posix(),
+                        "local_path": file_path.relative_to(models_root).as_posix(),
+                        "size": size,
+                        "sha256": _sha256_file(file_path),
+                    }
+                )
 
         version = 1
-        old_entry = prev_models.get(rel_stem)
+        old_entry = prev_models.get(model_key)
         if isinstance(old_entry, dict):
             old_version = int(old_entry.get("version", 1) or 1)
             old_files = old_entry.get("files")
@@ -298,13 +429,22 @@ def build_manifest(
             else:
                 version = old_version + 1
 
-        extra_meta = extra_models.get(rel_stem)
+        extra_meta = extra_models.get(model_key)
+        if extra_meta is not None:
+            meta_task = _engine_task(extra_meta["engine"])
+            if meta_task != task:
+                raise ValueError(
+                    f"Model {model_key!r} is detected as task={task!r}, but {extra_path.name} "
+                    f"registers it with engine={extra_meta['engine']!r} (task={meta_task!r})"
+                )
+
         if extra_meta is not None and extra_meta.get("tags"):
             tags = list(extra_meta["tags"])
         else:
-            tags = infer_tags_for_stem(rel_stem)
+            tags = infer_tags_for_stem(model_key)
 
         model_entry: dict[str, Any] = {
+            "task": task,
             "version": version,
             "total_size": total_size,
             "tags": tags,
@@ -313,7 +453,7 @@ def build_manifest(
         if extra_meta is not None:
             reg_block = {k: v for k, v in extra_meta.items() if k != "tags"}
             model_entry["register"] = reg_block
-        entries[rel_stem] = model_entry
+        entries[model_key] = model_entry
 
     orphan_bins = [
         p.relative_to(repo_root).as_posix()
