@@ -1,6 +1,6 @@
 # sr-ncnn-vulkan-models
 
-Official ncnn model weights for [sr-vulkan](https://github.com/MoeCodeLab/sr-vulkan) and [sr-ncnn-vulkan-GUI](https://github.com/MoeCodeLab/sr-ncnn-vulkan-GUI).
+Official ncnn model weights for [sr-vulkan](https://github.com/MoeCodeLab/sr-ncnn-vulkan) and [sr-ncnn-vulkan-GUI](https://github.com/MoeCodeLab/sr-ncnn-vulkan-GUI).
 
 ## Directory Layout
 
